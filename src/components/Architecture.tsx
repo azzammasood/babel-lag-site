@@ -31,7 +31,6 @@ const STAGES: Stage[] = [
     title: "Store",
     tools: [
       { name: "Delta Lake (delta-rs)", role: "bronze, silver and gold Delta tables", logo: "delta-lake.svg" },
-      { name: "Databricks Unity Catalog", role: "volumes, Auto Loader, governed tables", logo: "databricks.svg" },
     ],
   },
   {
@@ -39,8 +38,7 @@ const STAGES: Stage[] = [
     tools: [
       { name: "DuckDB", role: "the core SQL: lag, depth, demand, live", logo: "duckdb.svg" },
       { name: "Apache Spark", role: "the same SQL, and Structured Streaming", logo: "spark.svg" },
-      { name: "Databricks Lakeflow", role: "declarative pipeline with expectations", logo: "databricks.svg" },
-      { name: "dbt", role: "marts and tests on DuckDB and Databricks", logo: "dbt.svg" },
+      { name: "dbt", role: "marts and tests on DuckDB", logo: "dbt.svg" },
     ],
   },
   {
@@ -75,7 +73,6 @@ const STAGES: Stage[] = [
 
 const ORCHESTRATION: Tool[] = [
   { name: "GitHub Actions", role: "the production schedule", logo: "github-actions.svg" },
-  { name: "Databricks Jobs", role: "deployed by an Asset Bundle", logo: "databricks.svg" },
   { name: "Dagster", role: "the asset graph", logo: "dagster.svg" },
 ];
 
@@ -123,9 +120,8 @@ export function Architecture() {
         </ul>
       </div>
       <figcaption id="arch-cap" className="key">
-        Data flows left to right (top to bottom on a phone). The same SQL runs in two profiles: DuckDB and delta-rs on
-        GitHub Actions keep the site updating at no cost, and Spark, Kafka and Databricks show the same work at a
-        larger scale. Logos belong to their projects and are used only to name them; sources and licences are listed
+        Data flows left to right (top to bottom on a phone). DuckDB and delta-rs on GitHub Actions keep the site
+        updating at no cost; Kafka and Spark run the same SQL in a local stack. Logos belong to their projects and are used only to name them; sources and licences are listed
         in the site repository.
       </figcaption>
     </figure>

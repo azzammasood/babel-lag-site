@@ -38,8 +38,8 @@ export default function Maker() {
         <h2>How I run it</h2>
         <ul>
           <li>
-            It costs <S>$0</S>. Production runs on GitHub Actions; the heavier showcase runs on Databricks Free Edition
-            and a local stack, and falls back to the free profile when it cannot run.
+            It costs <S>$0</S>. Production runs on GitHub Actions; Kafka and Spark run the same logic
+            in a local stack.
           </li>
           <li>It is non-commercial, and the code is MIT licensed.</li>
           <li>
