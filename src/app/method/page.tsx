@@ -147,13 +147,14 @@ export default function Method() {
         <h2>Weekly report</h2>
         <ul>
           <li>
-            Once a week a free AI model on OpenRouter writes a short summary
-            from numbers already in the exports. It computes nothing and costs
-            nothing (only free models are allowed).
+            Once a week an open AI model, running on the same GitHub machines
+            as the pipeline, writes a short summary from numbers already in the
+            exports. A free hosted model is asked only if none of its drafts
+            passes the checks. It computes nothing and costs nothing.
           </li>
           <li>
             Before publishing, every number in the text is checked against those
-            numbers, every language code must be one of them, and any ranking
+            numbers, every language must be one of them, and any ranking
             (largest, shortest, longest) must come from a list the pipeline
             computed. A text that fails any check is thrown away and nothing is
             published.

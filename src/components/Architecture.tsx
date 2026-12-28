@@ -64,7 +64,7 @@ const STAGES: Stage[] = [
     tools: [
       { name: "JSON exports", role: "versioned and schema-checked", logo: "json.svg" },
       { name: "GitHub release", role: "the files this site reads", logo: "github.svg" },
-      { name: "OpenRouter", role: "the weekly report, numbers checked", logo: "openrouter.svg" },
+      { name: "Qwen", role: "the weekly report, numbers checked", logo: "qwen.svg" },
       { name: "Next.js", role: "this static site", logo: "nextjs.svg" },
       { name: "GitHub Pages", role: "hosting, rebuilt every hour", logo: "github-pages.svg", wide: true },
     ],
